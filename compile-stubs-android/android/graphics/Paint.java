@@ -1,0 +1,6 @@
+package android.graphics;
+import java.awt.font.*;public class Paint{public enum Style{FILL,STROKE}public enum Cap{BUTT,ROUND}public enum Join{ROUND}public enum Align{LEFT,CENTER}
+public static class FontMetrics{public float ascent,descent;}Style st=Style.FILL;Cap cap=Cap.BUTT;Align al=Align.LEFT;float sw=1,ts=12;int col=-1;Shader sh;Typeface tf;public Paint(int f){}
+public void setStyle(Style s){st=s;}public void setStrokeCap(Cap c){cap=c;}public void setStrokeJoin(Join c){}public void setTextAlign(Align a){al=a;}public void setStrokeWidth(float f){sw=f;}public void setTextSize(float f){ts=f;}public void setColor(int c){col=c;}public void setAlpha(int a){col=(col&0xffffff)|a<<24;}public Shader setShader(Shader s){return sh=s;}public Typeface setTypeface(Typeface t){return tf=t;}
+java.awt.Font fo(){return (tf!=null&&tf.f!=null?tf.f:Typeface.M.f).deriveFont(ts);}static FontRenderContext R=new FontRenderContext(null,true,true);
+public float measureText(String s){return (float)fo().getStringBounds(s,R).getWidth();}public FontMetrics getFontMetrics(){FontMetrics m=new FontMetrics();LineMetrics l=fo().getLineMetrics("0",R);m.ascent=-l.getAscent();m.descent=l.getDescent();return m;}}

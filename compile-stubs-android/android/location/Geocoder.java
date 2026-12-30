@@ -1,0 +1,2 @@
+package android.location;
+public class Geocoder{public Geocoder(android.content.Context c,java.util.Locale l){}public static boolean isPresent(){return false;}public java.util.List<Address> getFromLocationName(String s,int i)throws java.io.IOException{return null;}}

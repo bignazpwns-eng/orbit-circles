@@ -1,0 +1,12 @@
+build/
+tools/
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+*.idsig
+!base/OrbitCircles-3.0.4-RC5-Preview.apk
+.env
+.DS_Store
+__pycache__/

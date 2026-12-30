@@ -1,0 +1,2 @@
+package android.text.format;
+public class DateFormat{public static boolean is24HourFormat(android.content.Context c){return false;}public static CharSequence format(CharSequence f,java.util.Date d){return new java.text.SimpleDateFormat(f.toString()).format(d);}}

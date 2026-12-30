@@ -1,0 +1,2 @@
+package android.content;
+public class Context{public String getPackageName(){return "x";}public Context getApplicationContext(){return this;}public android.content.res.Resources getResources(){return new android.content.res.Resources();}public SharedPreferences getSharedPreferences(String a,int b){return null;}}

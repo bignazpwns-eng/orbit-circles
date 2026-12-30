@@ -1,0 +1,2 @@
+package android.widget;
+public class RemoteViews{public void setTextColor(int a,int b){}public void setContentDescription(int a,CharSequence b){}public void setViewLayoutWidth(int a,float b,int c){}public void setViewLayoutHeight(int a,float b,int c){}public void setViewLayoutMargin(int a,int b,float c,int d){}public void setViewVisibility(int a,int b){}public void setOnClickPendingIntent(int a,android.app.PendingIntent b){}}

@@ -1,0 +1,3 @@
+package android.graphics;
+public class SweepGradient extends Shader{public float x,y,rot;public int[] c;public float[] s;public SweepGradient(float a,float b,int[] k,float[] t){x=a;y=b;c=k;s=t;p=java.awt.Color.WHITE;}public void setLocalMatrix(Matrix m){rot=m.d;}
+public java.awt.Color at(float deg){float t=(((deg-rot)%360)+360)%360/360f;for(int i=1;i<s.length;i++)if(t<=s[i]){float f=s[i]==s[i-1]?0:(t-s[i-1])/(s[i]-s[i-1]);int r=0;for(int b=0;b<32;b+=8)r|=Math.round((c[i-1]>>>b&255)*(1-f)+(c[i]>>>b&255)*f)<<b;return new java.awt.Color(r,true);}return new java.awt.Color(c[c.length-1],true);}}
