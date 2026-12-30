@@ -5,6 +5,10 @@ An Android home screen widget that shows the time, weather and battery as overla
 ![Folded](docs/folded.png)
 ![Unfolded](docs/unfolded.png)
 
+## Using the app
+
+See the [user guide](docs/USER-GUIDE.md) for how to install the app, add the widget, set your weather location, change the look and fix common problems.
+
 ## How this repo works
 
 The original Android project is not here. Each build starts from the 3.0.4 RC5 app in `base/`, applies `patch/patch.py`, and adds the new design from `src/`.
