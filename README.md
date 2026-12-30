@@ -35,7 +35,7 @@ Needs Java 17 or later, Python 3, curl, zip and unzip on macOS or Linux.
 To sign, set these first. Never commit the key or its password.
 
 ```bash
-export KEYSTORE=/path/to/trio.jks KEY_ALIAS=trio
+export KEYSTORE=/path/to/orbit-circles.jks KEY_ALIAS=orbit
 read -rs KEY_PASSWORD; export KEY_PASSWORD
 ```
 
